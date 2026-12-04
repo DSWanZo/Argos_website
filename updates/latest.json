@@ -1,4 +1,4 @@
 {
-  "version": "1.3.2",
-  "releaseNotes": "New: neural correlation can use several GPUs at once with \"All GPUs\" (experimental). New demo images, with the exact displacement field to compare your results against. Fixed: neural correlation always ran on the first GPU, whatever GPU was selected."
+  "version": "1.4.0",
+  "releaseNotes": "New: a new H-DIC for cracks and slip bands. Each window tests every discontinuity orientation and keeps the jump only where it is significant, returning a dense displacement field with the jump, its direction and position. New Quality tab: per-pixel correlation residual, plus uncertainty maps for the H-DIC. New neural correlation model, trained on more varied textures (surfaces without speckle, images that change between states). 3D Maps: height tiles are now levelled against each other, so tiles no longer show in u_z. Improved: redesigned interface, more robust global alignment, no more square artifacts in neural correlation. Fixed: inverted map colors (red and blue were swapped), mosaic tiles taken in the wrong order when names end with numbers, strain export blocking the interface, application still running after closing."
 }
