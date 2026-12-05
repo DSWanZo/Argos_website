@@ -1,4 +1,4 @@
 {
-  "version": "1.4.0",
-  "releaseNotes": "New: a new H-DIC for cracks and slip bands. Each window tests every discontinuity orientation and keeps the jump only where it is significant, returning a dense displacement field with the jump, its direction and position. New Quality tab: per-pixel correlation residual, plus uncertainty maps for the H-DIC. New neural correlation model, trained on more varied textures (surfaces without speckle, images that change between states). 3D Maps: height tiles are now levelled against each other, so tiles no longer show in u_z. Improved: redesigned interface, more robust global alignment, no more square artifacts in neural correlation. Fixed: inverted map colors (red and blue were swapped), mosaic tiles taken in the wrong order when names end with numbers, strain export blocking the interface, application still running after closing."
+  "version": "1.4.1",
+  "releaseNotes": "Fracture tab now responsive on large fields: threshold and line width adjust instantly, reopening a project no longer recomputes the crack line, and line detection is about seven times faster. Exported maps are unchanged. Updated user documentation."
 }
